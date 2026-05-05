@@ -1,0 +1,14 @@
+CLAUDE.md
+CLAUDE.local.md
+.env
+.env.local
+.env*.local
+node_modules/
+.next/
+out/
+prisma/dev.db
+prisma/*.db-journal
+src/generated/
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
